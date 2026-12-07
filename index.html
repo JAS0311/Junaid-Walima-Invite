@@ -100,6 +100,7 @@ h2{font-family:'Bodoni Moda','Playfair Display',serif;font-size:clamp(40px,8vw,6
 .family:before{content:"✧";position:absolute;top:-12px;left:50%;transform:translateX(-50%);padding:0 12px;background:#f6efdf;color:#a77b32;font-size:18px}
 .family .role{letter-spacing:.28em;color:#98702f}
 .family .child{font-size:clamp(37px,5vw,49px);text-shadow:0 1px rgba(255,255,255,.7)}
+.family .child .initial-a{font-family:'Italianno',cursive;font-size:1.32em;line-height:.72;display:inline-block;margin-right:-.035em;color:#a77b32;font-weight:400;text-shadow:0 1px rgba(255,255,255,.72)}
 .family .parents{font-size:clamp(20px,3vw,24px)}
 .details{background:linear-gradient(145deg,#f7f0e2,#e9dfcc)}
 .event-card{padding:48px 30px;border:1px solid #a77b32;outline:1px solid rgba(167,123,50,.36);outline-offset:8px;background:linear-gradient(145deg,#fffaf0,#eee3cf);box-shadow:0 22px 65px rgba(28,53,40,.13),inset 0 0 0 7px rgba(255,255,255,.38)}
@@ -128,6 +129,94 @@ h2{font-family:'Bodoni Moda','Playfair Display',serif;font-size:clamp(40px,8vw,6
 .fade{transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
 @media(max-width:560px){.opening-gate{padding:18px}.gate-card{min-height:min(730px,calc(100svh - 62px));padding:55px 20px}.gate-title{font-size:clamp(62px,16vw,80px);margin:28px 0 34px}.gate-card:before{inset:10px}.hero{padding:46px 16px}.ornament{inset:15px}.family{padding:26px 10px 23px}.event-card{padding:40px 20px}.timer{gap:10px;padding:20px 7px}.unit strong{font-size:clamp(34px,9vw,48px)}.calendar-card{padding:27px 16px 23px}}
 
+
+
+/* Final colour correction: remove the silver spotlight and use a warm, high-contrast royal palette */
+section:not(.hero), section:not(.hero)::before, section:not(.hero)::after {
+  background-image: none !important;
+}
+/* Family names: warm ivory with emerald typography and antique-gold framing */
+.families {
+  background: #eee3cf !important;
+  color: #17392f;
+  border-top: 1px solid #b18a45;
+  border-bottom: 1px solid #b18a45;
+}
+.families h2 { color: #123b30 !important; text-shadow: none !important; }
+.families .kicker, .families .family .role { color: #946b28 !important; }
+.families .small-note { color: #46584b !important; }
+.family {
+  background: #f8f1e3 !important;
+  border: 1px solid #b18a45 !important;
+  box-shadow: inset 0 0 0 5px rgba(177,138,69,.10), 0 12px 28px rgba(18,59,48,.10) !important;
+}
+.family .child { color: #123b30 !important; text-shadow: none !important; }
+.family .parents { color: #3e4c40 !important; }
+.family:before { background: #eee3cf !important; color: #9a702b !important; }
+/* Celebration: solid deep emerald, ivory lettering, champagne invitation panel */
+.details {
+  background: #0d3027 !important;
+  background-image: none !important;
+  color: #f7f0df !important;
+  border-top: 1px solid #b18a45;
+  border-bottom: 1px solid #b18a45;
+}
+.details .kicker { color: #e0c47d !important; }
+.details h2 { color: #fff5df !important; text-shadow: none !important; }
+.details .small-note { color: #e7dcc4 !important; }
+.details .event-card {
+  background: #f4ead6 !important;
+  background-image: none !important;
+  border: 1px solid #c19a4d !important;
+  outline: 1px solid rgba(230,209,154,.55) !important;
+  box-shadow: inset 0 0 0 7px rgba(255,255,255,.22), 0 18px 42px rgba(0,0,0,.22) !important;
+  color: #17392f !important;
+}
+.details .event-card:before, .details .event-card:after { background: #0d3027 !important; color: #e0c47d !important; }
+.details .event-name { color: #123b30 !important; text-shadow: none !important; }
+.details .event-date { color: #805b25 !important; }
+.details .event-time, .details .venue { color: #123b30 !important; }
+.details .address { color: #4d594c !important; }
+.details .map-btn { color: #123b30 !important; border-color: #a77b32 !important; }
+/* Countdown: a deeper, even green rather than a metallic glow */
+.countdown {
+  background: #174536 !important;
+  background-image: none !important;
+  color: #f8f0df !important;
+  border-top: 1px solid #b18a45 !important;
+  border-bottom: 1px solid #b18a45 !important;
+  box-shadow: inset 0 0 0 8px rgba(216,189,123,.045) !important;
+}
+.countdown h2 { color: #fff5df !important; text-shadow: none !important; }
+.countdown .kicker, .countdown .unit strong { color: #e6cf91 !important; }
+.countdown .unit span { color: #f0e5cf !important; }
+/* Keepsake: softly textured-looking warm ivory, without white shine */
+.capture {
+  background: #e9dfcc !important;
+  background-image: none !important;
+  color: #17392f !important;
+  border-top: 1px solid #b18a45;
+  border-bottom: 1px solid #b18a45;
+}
+.capture h2 { color: #123b30 !important; text-shadow: none !important; }
+.capture .kicker { color: #946b28 !important; }
+.capture .small-note { color: #4b594d !important; }
+.capture .card-preview { background: #f8f1e3 !important; }
+/* Venue directions: deep emerald with clear ivory text and a framed QR */
+.qr-section {
+  background: #0d3027 !important;
+  background-image: none !important;
+  color: #f7f0df !important;
+  border-top: 1px solid #b18a45;
+  border-bottom: 1px solid #b18a45;
+}
+.qr-section h2 { color: #fff5df !important; text-shadow: none !important; }
+.qr-section .kicker { color: #e0c47d !important; }
+.qr-section .small-note { color: #e7dcc4 !important; }
+.qr-section .qr { background: #f8f1e3 !important; border: 8px solid #f8f1e3 !important; outline: 1px solid #b18a45; }
+/* Ensure no overlay/filter can wash out the colour or typography */
+.details *, .families *, .countdown *, .capture *, .qr-section * { filter: none; }
+
 </style></head>
 <body><div class="opening-gate" id="openingGate"><div class="gate-card"><p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><div class="eyebrow">A celebration of love &amp; barakah</div><div class="gate-title"><span>Junaidali</span><span class="gate-amp">&amp;</span><span class="gate-aanam"><span class="initial-a">A</span>anam</span></div><div class="ornamental-divider">✧ ❧ ✧</div><p class="invite-line">You are warmly invited<br>to our Walima</p><button class="gate-open" id="openInvite" type="button">Open Invitation</button></div></div><div class="grain"></div>
 <header class="hero"><div class="ornament"></div><div class="hero-inner">
@@ -136,7 +225,7 @@ h2{font-family:'Bodoni Moda','Playfair Display',serif;font-size:clamp(40px,8vw,6
 <p class="invite-line">Together with our families,<br>we joyfully invite you to celebrate<br>our Walima.</p><div class="date-line">Sunday · 10 January 2027</div>
 </div><div class="scroll-cue">Scroll to explore &nbsp; ↓</div></header>
 <section class="verse"><div class="wrap fade"><div class="kicker">A verse on love &amp; mercy</div><h2>A beautiful beginning</h2><div class="arabic">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div><p class="translation">“And among His signs is that He created for you spouses from among yourselves so that you may find comfort in them. And He has placed between you affection and mercy.”</p><div class="ref">Surah Ar-Rum · 30:21</div><div class="ornamental-divider">✧ ❧ ✧</div></div></section>
-<section class="families"><div class="wrap fade"><div class="kicker">Two families · One celebration</div><h2>With the love of our families</h2><div class="family-grid"><div class="family"><div class="role">The groom</div><div class="child">Junaidali Sayed</div><div class="parents">Son of<br>PI Jahangirali &amp; Naziya Sayed</div></div><div class="family"><div class="role">The bride</div><div class="child">Aanam Shaikh</div><div class="parents">Daughter of<br>Farhan &amp; Yasmeen Shaikh</div></div></div><div class="ornamental-divider">✧ ❧ ✧</div><p class="small-note">We look forward to celebrating this blessed occasion with you.</p></div></section>
+<section class="families"><div class="wrap fade"><div class="kicker">Two families · One celebration</div><h2>With the love of our families</h2><div class="family-grid"><div class="family"><div class="role">The groom</div><div class="child">Junaidali Sayed</div><div class="parents">Son of<br>PI Jahangirali &amp; Naziya Sayed</div></div><div class="family"><div class="role">The bride</div><div class="child"><span class="initial-a">A</span>anam Shaikh</div><div class="parents">Daughter of<br>Farhan &amp; Yasmeen Shaikh</div></div></div><div class="ornamental-divider">✧ ❧ ✧</div><p class="small-note">We look forward to celebrating this blessed occasion with you.</p></div></section>
 <section class="details"><div class="wrap fade"><div class="kicker">The celebration</div><h2>Walima</h2><p class="small-note">Your presence and duas will make our celebration truly special.</p><div class="event-card"><div class="event-name">Walima</div><div class="event-date">Sunday, 10 January 2027</div><div class="event-time">8:00 PM onwards · Baad Namaz-e-Isha</div><div class="ornamental-divider">✧</div><div class="venue">Swarajya Lawns</div><div class="address">Yeor Hills, Thane West</div><a class="map-btn" href="https://maps.app.goo.gl/RpuK1X2mmUEkCEaL7?g_st=ic" target="_blank" rel="noopener">Open venue in Google Maps ↗</a></div><section class="countdown"><div class="wrap fade"><div class="kicker">Save the date</div><h2>Counting the moments</h2><div class="timer" id="timer"><div class="unit"><strong id="days">—</strong><span>Days</span></div><div class="unit"><strong id="hours">—</strong><span>Hours</span></div><div class="unit"><strong id="minutes">—</strong><span>Minutes</span></div><div class="unit"><strong id="seconds">—</strong><span>Seconds</span></div></div></div></section></div></section>
 <section class="capture"><div class="wrap fade"><div class="kicker">A keepsake for you</div><h2>Capture the moments</h2><p class="small-note">Keep our Walima invitation close. Open the original card to view, save or share it with your loved ones.</p><div class="card-preview"><a href="assets/walima-invitation-card.webp" target="_blank" rel="noopener" aria-label="View the original Walima invitation card"><img src="assets/walima-invitation-card.webp" alt="Junaidali and Aanam's original Walima invitation card"></a></div><div class="invite-download"><div class="download-ornament">✧ ❧ ✧</div><p class="download-kicker">Keep the invitation close</p><a class="download-btn" href="assets/walima-invitation-card.webp" target="_blank" rel="noopener" aria-label="Open the Walima invitation card in a new tab">↓ &nbsp; DOWNLOAD INVITE</a><p class="download-note">Tap to open the original invitation card in full size. You can save it from the image.</p></div></div></section>
 
